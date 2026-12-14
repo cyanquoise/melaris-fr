@@ -1,2 +1,6 @@
-# melaris-fr
-Banque vocale UTAU française / French UTAU voicebank
+# Mélaris (メラリス) French voicebank
+- CVVC
+- 6 voice colors
+- Bipitch & Monopitch
+
+[**WEBSITE**](https://quoise.nekoweb.org/melaris)
